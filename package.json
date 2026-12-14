@@ -1,0 +1,14 @@
+{
+  "name": "polaris-crew-planner",
+  "version": "1.0.0",
+  "description": "Two-crew daily flight shift planner, replanner, and plan validator for Polaris Aviation.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "plan": "node src/cli.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
