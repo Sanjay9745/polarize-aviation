@@ -60,5 +60,4 @@ const check = validatePlan(result.plans[0], {
 - `test/duty.test.js` — exact boundary and duty legality tests
 - `test/planner.test.js` — worked example, greedy trap, tie-breakers, cumulative updates, empty inputs, and CLI smoke test
 - `test/validator.test.js` — feasibility checks, reporting accuracy, suboptimal legal plans, and post-update invalidation
-- `docs/` — assignment brief and example input
 - `DECISIONS.md` — written answers (authored separately)
